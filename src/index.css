@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background: linear-gradient(180deg, #fff8ed 0%, #fffdf8 45%, #ffffff 100%);
+}
+
+#root {
+  min-height: 100vh;
+}
