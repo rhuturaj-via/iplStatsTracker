@@ -1,0 +1,34 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = "postgresql://user@localhost:5432/viadb?schema=public"
+}
+
+model TeamStanding {
+  id     Int    @id @default(autoincrement())
+  name   String @unique
+  played Int
+  won    Int
+  lost   Int
+  points Int
+  nrr    String
+}
+
+model OrangeCapEntry {
+  id    Int    @id @default(autoincrement())
+  rank  Int    @unique
+  name  String
+  team  String
+  value String
+}
+
+model PurpleCapEntry {
+  id    Int    @id @default(autoincrement())
+  rank  Int    @unique
+  name  String
+  team  String
+  value String
+}
